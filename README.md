@@ -1,6 +1,6 @@
 # Abderrazzak Aiba
 
-Full-stack developer (web and mobile) in El Oued, Algeria. I work remotely in Arabic, English and French.
+Full-stack developer (web and mobile) in El Oued, Algeria. I build web and mobile apps with Next.js, React Native and Laravel.
 
 **Now**
 - Building Dentapli, a Canadian dental staffing platform (pre-launch, private code): Next.js, React Native/Expo, PostgreSQL, Playwright
